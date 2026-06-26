@@ -1,0 +1,41 @@
+{
+  "name": "evm-multisend-wallet",
+  "version": "1.0.0",
+  "description": "Multi-send EVM wallet: batch-send native coin and ERC-20 tokens to many addresses from a CSV, with an optional gas-saving Disperse smart contract.",
+  "type": "commonjs",
+  "bin": {
+    "multisend": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "send": "node src/cli.js",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "lint": "eslint \"src/**/*.js\" \"scripts/**/*.js\" \"test/**/*.js\""
+  },
+  "keywords": [
+    "ethereum",
+    "evm",
+    "multisend",
+    "airdrop",
+    "disperse",
+    "erc20",
+    "ethers",
+    "wallet",
+    "batch-transfer"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.5.0",
+    "eslint": "^8.57.1",
+    "hardhat": "^2.22.10"
+  }
+}
